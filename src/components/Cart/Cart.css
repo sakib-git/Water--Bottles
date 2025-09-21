@@ -1,0 +1,8 @@
+.savecard{
+display: flex;
+gap: 10px;
+}
+.savecard img{
+  width: 100px;
+  border-radius: 10px;
+}
